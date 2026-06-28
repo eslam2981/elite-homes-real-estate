@@ -1,82 +1,20 @@
-/* Mega Menu  */
-#navbarSupportedContent .mega-menu {
-  font-size: 0.78rem;
-}
-#navbarSupportedContent .mega-menu h6 {
-  font-size: 0.75rem;
-  margin-bottom: 0.5rem !important;
-}
-#navbarSupportedContent .mega-menu small,
-#navbarSupportedContent .mega-menu .fs-xs,
-#navbarSupportedContent .mega-menu .fs-07,
-#navbarSupportedContent .mega-menu .fs-085 {
-  font-size: 0.65rem !important;
-}
-#navbarSupportedContent .mega-menu .fs-5 {
-  font-size: 0.9rem !important;
-}
-#navbarSupportedContent .mega-menu .container {
-  padding-left: 0.5rem;
-  padding-right: 0.5rem;
-}
-#navbarSupportedContent .mega-menu .row {
-  --bs-gutter-x: 0.5rem;
-}
-#navbarSupportedContent .mega-menu .hover-card {
-  padding: 0.5rem !important;
-}
-#navbarSupportedContent .mega-menu .location-card {
-  min-height: 70px;
-}
-#navbarSupportedContent .mega-menu .property-list li {
-  margin-bottom: 0.4rem !important;
-}
-
-/* Featured Cards  */
-#navbarSupportedContent .mega-menu .featured-card {
-  flex-direction: column;
-  align-items: stretch;
-  gap: 0.75rem;
-  margin-bottom: 1.5rem !important;
-  padding: 0.25rem;
-}
-#navbarSupportedContent .mega-menu .featured-card img.avatar-60 {
-  margin-right: 0 !important;
-  width: 100% !important;
-  height: 200px !important;
-  object-fit: cover;
-  border-radius: 0.5rem;
-  flex-shrink: 0;
-}
-#navbarSupportedContent .mega-menu .featured-card > div {
-  min-width: 0;
-  flex: 1;
-  overflow: hidden;
-}
-#navbarSupportedContent .mega-menu .featured-card h6,
-#navbarSupportedContent .mega-menu .featured-card span {
-  overflow-wrap: break-word;
-  word-break: break-word;
-  white-space: normal;
-}
-
-/* Tablet screens and up */
+/* Mega Menu Section */
 @media (min-width: 576px) {
   #navbarSupportedContent .mega-menu .featured-card {
     flex-direction: row;
     align-items: center;
     gap: 0;
-    margin-bottom: 1rem !important;
+    margin-bottom: 1rem;
   }
   #navbarSupportedContent .mega-menu .featured-card img.avatar-60 {
-    margin-right: 1rem !important;
-    width: 50px !important;
-    height: 50px !important;
+    margin-right: 1rem;
+    width: 50px;
+    height: 50px;
   }
 }
 
-/* Navbar and Mega Menu Layout (lg-screen) */
-@media (min-width: 992px) {
+/* Navbar and Mega Menu Section */
+@media (min-width: 1200px) {
   .navbar-nav .nav-link {
     padding: 0.5rem 0.5rem;
     border-radius: 0;
@@ -119,6 +57,8 @@
     box-shadow: none;
     border-top: none;
     z-index: auto;
+    max-height: none;
+    overflow-y: visible;
   }
 
   #navbarSupportedContent .navbar-nav {
@@ -187,7 +127,7 @@
 
   #navbarSupportedContent .property-list li {
     width: 100%;
-    margin-bottom: 0.5rem !important;
+    margin-bottom: 0.5rem;
   }
 
   /* Revert Mobile Font Scaling */
@@ -196,16 +136,16 @@
   }
   #navbarSupportedContent .mega-menu h6 {
     font-size: 1rem;
-    margin-bottom: 0.5rem !important;
+    margin-bottom: 0.5rem;
   }
   #navbarSupportedContent .mega-menu small,
   #navbarSupportedContent .mega-menu .fs-xs,
   #navbarSupportedContent .mega-menu .fs-07,
   #navbarSupportedContent .mega-menu .fs-085 {
-    font-size: 0.875rem !important;
+    font-size: 0.875rem;
   }
   #navbarSupportedContent .mega-menu .fs-5 {
-    font-size: 1.25rem !important;
+    font-size: 1.25rem;
   }
   #navbarSupportedContent .mega-menu .container {
     padding-left: calc(var(--bs-gutter-x) * 0.5);
@@ -215,7 +155,7 @@
     --bs-gutter-x: 1.5rem;
   }
   #navbarSupportedContent .mega-menu .hover-card {
-    padding: 1rem !important;
+    padding: 1rem;
   }
   #navbarSupportedContent .mega-menu .location-card {
     min-height: auto;
@@ -223,24 +163,24 @@
   #navbarSupportedContent .mega-menu .featured-card {
     flex-direction: row;
     align-items: center;
-    margin-bottom: 1rem !important;
+    margin-bottom: 1rem;
     padding: 1rem;
   }
   #navbarSupportedContent .mega-menu .featured-card img.avatar-60 {
-    margin-right: 1rem !important;
-    width: 60px !important;
-    height: 60px !important;
+    margin-right: 1rem;
+    width: 60px;
+    height: 60px;
   }
 }
-/* Hero Section Title (md-screen) */
+/* Hero Section */
 @media (min-width: 768px) {
   .hero-title {
-    font-size: 4rem !important;
+    font-size: 4rem;
   }
 }
 
 
-/* Clients Carousel (md-screen) */
+/* Clients Section */
 @media (min-width: 768px) {
   .client-card {
     width: 75%;
@@ -259,7 +199,7 @@
   }
 }
 
-/* Clients Carousel (lg-screen) */
+/* Clients Section */
 @media (min-width: 992px) {
   .client-card {
     width: 85%;
@@ -274,3 +214,13 @@
   }
 }
 
+/* Contact Section */
+@media (max-width: 1199.98px) {
+  .contact-social-card .social-btn {
+    width: 38px;
+    height: 38px;
+  }
+  .contact-social-card .social-btn i {
+    font-size: 1.1rem;
+  }
+}
